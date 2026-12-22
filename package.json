@@ -1,0 +1,22 @@
+{
+  "name": "pdf-page-order-plan",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to compute duplex simplex-scan interleave page maps, reverse-order plans, odd/even collation sequences, and blank-separator insertions before organizing PDF pages.",
+  "type": "module",
+  "bin": {
+    "pdf-page-order-plan": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "organize-pdf",
+    "reorder-pdf-pages",
+    "interleave-pdf",
+    "duplex-scan-collate",
+    "reverse-pdf",
+    "pdf-workflow"
+  ],
+  "homepage": "https://www.pdffields.com/organize-pdf",
+  "license": "MIT"
+}
